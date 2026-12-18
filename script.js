@@ -1,5 +1,5 @@
 // MindMetric frontend. API URL, request keys and response key preserved from the original app.
-const API_URL = "https://mental-health-predictor-u80p.onrender.com/predict";
+const API_URL = "https://mental-health-predictor-1-s6tk.onrender.com/predict";
 
 const form = document.getElementById("predict-form");
 const button = document.getElementById("predict-btn");
